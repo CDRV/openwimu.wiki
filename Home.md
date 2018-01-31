@@ -1,3 +1,4 @@
+![Analytics](https://ga-beacon.appspot.com/UA-27707792-6/github-home?pixel)
 # Welcome to the OpenWIMU project!
 
 Many wireless inertial measurement systems are commercially available. However, with those systems, it is usually complex to add new features, sensing capabilities and parameters customizations. The OpenWIMU project was created to address those limitations. More specifically:
